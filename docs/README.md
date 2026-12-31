@@ -12,6 +12,7 @@ Propertys is a landing page for a concept housing cluster: 48 homes on one side 
 ## Try it
 
 - Open the [live demo](https://propertys.vercel.app) in a browser.
+- Watch the [demo video](../assets/demo.mp4).
 - See the screenshots in the [README](../README.md).
 
 ## Features

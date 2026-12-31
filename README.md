@@ -38,4 +38,6 @@ TanStack Start, React, TypeScript, Tailwind CSS, Three.js, GSAP, Zod.
 
 The code is in a private repository.
 
+[Watch the demo video](assets/demo.mp4)
+
 <p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
